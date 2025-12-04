@@ -1,0 +1,19 @@
+server:
+  port: ${CORE_PORT:8081}
+
+spring:
+  datasource:
+    url: ${CORE_DB_URL:jdbc:postgresql://localhost:5432/billing}
+    username: ${CORE_DB_USER:postgres}
+    password: ${CORE_DB_PASS:1234}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+
+logging:
+  level:
+    root: INFO
+    com.billingplatform.core: DEBUG
